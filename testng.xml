@@ -3,7 +3,7 @@
     <suite name="All Test Suite">
         <test verbose="2" preserve-order="true" name="C:/Users/MaanAj/OneDrive - Government of Ontario/Desktop/Github-Personel/ArtVault-TestAutomation/pom.xml">
             <classes>
-                <class name="base.baseTest"></class>
+                <class name="base.baseTest"/>
             </classes>
         </test>
 </suite>
